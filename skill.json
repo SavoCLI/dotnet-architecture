@@ -1,0 +1,27 @@
+{
+  "name": "dotnet-architecture",
+  "version": "0.1.0",
+  "description": "Principal-level software architecture for .NET systems: modular monoliths and module boundaries, dependency direction with ports and adapters, bounded contexts and context mapping, aggregates and consistency boundaries, use-case application services, CQRS-lite read/write separation, domain vs integration events, anti-corruption layers, event storming, strangler modernization, contract versioning strategy, ADRs and tradeoff records, quality attributes and fitness functions, deployment topologies and service splitting, SaaS tenancy architecture, and cell architecture with blast-radius control.",
+  "tags": [
+    "dotnet",
+    "csharp",
+    "architecture",
+    "dotnet-architecture",
+    "modular-monolith",
+    "bounded-contexts",
+    "ddd",
+    "aggregates",
+    "ports-adapters",
+    "hexagonal-architecture",
+    "cqrs",
+    "anti-corruption-layer",
+    "event-storming",
+    "strangler",
+    "adr",
+    "fitness-functions",
+    "microservices",
+    "multi-tenancy",
+    "cells"
+  ],
+  "entrypoint": "SKILL.md"
+}
